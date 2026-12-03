@@ -10,6 +10,7 @@
 [![VS Code](https://img.shields.io/badge/VS%20Code-%5E1.80.0-CF4A4D?style=flat-square&logo=visualstudiocode&logoColor=white)](https://code.visualstudio.com/)
 [![Variants](https://img.shields.io/badge/variants-5-8C5862?style=flat-square)](#five-rooms)
 [![License](https://img.shields.io/badge/license-MIT-DDCCAA?style=flat-square)](LICENSE)
+[![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey?style=flat-square)](https://code.visualstudio.com/)
 [![GitHub](https://img.shields.io/badge/GitHub-vaxicy%2Fheirloom--rooms--theme-241D37?style=flat-square&logo=github)](https://github.com/vaxicy/heirloom-rooms-theme)
 
 [English](#-english) · [简体中文](#-简体中文)
@@ -67,6 +68,14 @@ Or install the VSIX:
 code --install-extension heirloom-rooms-theme-1.0.0.vsix
 ```
 
+### Set it in settings.json
+
+```jsonc
+{
+  "workbench.colorTheme": "Heirloom Rooms - Painted Palm"
+}
+```
+
 ### What's tuned
 
 - **110 hand-placed UI colours** per room, covering the activity bar, side bar, tabs, panels,
@@ -122,6 +131,14 @@ code --install-extension heirloom-rooms-theme-1.0.0.vsix
 
 ```bash
 code --install-extension heirloom-rooms-theme-1.0.0.vsix
+```
+
+### 在 settings.json 中指定
+
+```jsonc
+{
+  "workbench.colorTheme": "Heirloom Rooms - Painted Palm"
+}
 ```
 
 ### 调校细节
