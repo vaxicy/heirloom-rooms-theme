@@ -1,0 +1,6 @@
+.codebuddy/**
+.gitignore
+scripts/**
+.tmp/**
+**/__pycache__/**
+*.vsix

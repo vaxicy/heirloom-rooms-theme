@@ -1,0 +1,64 @@
+{
+  "name": "heirloom-rooms-theme",
+  "displayName": "Heirloom Rooms Theme",
+  "description": "Five vintage interiors in poppy, palm, bramble, ochre and Prussian blue.",
+  "version": "1.0.0",
+  "publisher": "lilinhuang",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "light",
+    "dark",
+    "vintage",
+    "interior",
+    "poppy",
+    "palm",
+    "bramble",
+    "ochre",
+    "parlour"
+  ],
+  "icon": "assets/icon.png",
+  "license": "MIT",
+  "galleryBanner": {
+    "color": "#241D37",
+    "theme": "dark"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/vaxicy/heirloom-rooms-theme"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "label": "Heirloom Rooms - Poppy Hour",
+        "uiTheme": "vs",
+        "path": "./themes/heirloom-rooms-poppy-hour-color-theme.json"
+      },
+      {
+        "label": "Heirloom Rooms - Painted Palm",
+        "uiTheme": "vs",
+        "path": "./themes/heirloom-rooms-painted-palm-color-theme.json"
+      },
+      {
+        "label": "Heirloom Rooms - Bramble Velvet",
+        "uiTheme": "vs-dark",
+        "path": "./themes/heirloom-rooms-bramble-velvet-color-theme.json"
+      },
+      {
+        "label": "Heirloom Rooms - Ochre Loom",
+        "uiTheme": "vs",
+        "path": "./themes/heirloom-rooms-ochre-loom-color-theme.json"
+      },
+      {
+        "label": "Heirloom Rooms - Blue Parlour",
+        "uiTheme": "vs-dark",
+        "path": "./themes/heirloom-rooms-blue-parlour-color-theme.json"
+      }
+    ]
+  }
+}

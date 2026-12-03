@@ -1,0 +1,10 @@
+{
+  "name": "Heirloom Rooms",
+  "rooms": {
+    "poppy-hour": ["#FFF0E5", "#CF4A4D", "#572F48"],
+    "painted-palm": ["#F8EEE3", "#8C5862", "#59404E"],
+    "bramble-velvet": ["#241D37", "#BAACD5", "#5C1F31"],
+    "ochre-loom": ["#DDCCAA", "#744C32", "#543F2E"],
+    "blue-parlour": ["#1C2F4D", "#D48D91", "#263D5B"]
+  }
+}
